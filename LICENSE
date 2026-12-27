@@ -1,0 +1,185 @@
+LIRAYS SCADA SERVER LICENSE AGREEMENT
+
+Version of 27 December 2026
+
+This agreement is between you and LiRAYS LLC, a limited liability company of Florida,
+United States ("we"). It covers the LiRAYS Scada server, which also works as a plant
+gateway, with its web app and its documentation ("LiRAYS Scada"). "You" is the person
+who accepts it or, when that person accepts it for a company, the company. Whoever
+accepts it for a company declares that they may do so.
+
+You accept this agreement when you say so during the installation, or when you install
+or use LiRAYS Scada. If you do not accept it, do not install it or use it.
+
+PLEASE READ SECTIONS 7 TO 11 WITH CARE. THEY SAY WHAT LIRAYS SCADA MUST NOT BE USED FOR,
+AND THEY LIMIT WHAT YOU CAN CLAIM FROM US.
+
+1. What you may do
+   We give you the right to install and use LiRAYS Scada at no cost, anywhere in the
+   world, for any purpose, also a commercial one and in production, on as many machines
+   as you want, yours or rented by you. This agreement sets no limit of variables, users
+   or screens. This right is not exclusive, and it lasts until this agreement ends.
+
+2. Integrators and machine builders
+   You may install, configure and operate LiRAYS Scada for a customer, on machines of
+   that customer or on yours, and charge for your work. You may deliver LiRAYS Scada
+   inside a machine or a product that you sell. Each customer has its own installation
+   and has to accept this agreement: give them a copy of it before they use LiRAYS
+   Scada.
+
+3. What you may not do
+   a. Offer LiRAYS Scada as a service that several customers share, hosted or managed in
+      one installation, or build a service that does so.
+   b. Sell, rent or sublicense LiRAYS Scada by itself.
+   c. Change the program, or give others a changed one. Settings, views, integrations
+      and programs that use its public interfaces are not changes.
+   d. Reverse engineer, decompile or disassemble it, or try in any other way to get its
+      source code, its algorithms or its inner design, or help others to do so.
+   e. Copy its code, its screens, its design or its documentation into another product,
+      or use LiRAYS Scada to make a product that imitates it or that replaces it. This
+      includes doing it with automated tools.
+   f. Remove or get around its signatures, its acceptance of this agreement or any other
+      protection that it has.
+   g. Remove the notices of this agreement or of its authors, or present LiRAYS Scada
+      under another name or as made by others.
+
+   Points d and e do not forbid what the law lets you do even when a contract says the
+   opposite. In that case, do only what that law allows, and ask us first for the
+   information that you need. You may write any program that talks to LiRAYS Scada
+   through its public interfaces, and you may test the security of your own
+   installation, if you tell us in private what you find.
+
+4. Copies
+   You may keep copies, and give others the packages as we publish them, whole and with
+   this agreement.
+
+5. What is ours and what is yours
+   LiRAYS Scada is ours, and we keep every right that this agreement does not give you.
+   We license it to you, and we do not sell it. That it is free does not mean that its
+   code is open: its source code and its inner design are trade secrets of ours. This
+   agreement gives you no right over our name or our logo, except to say that you use or
+   install LiRAYS Scada.
+
+   Your data, settings and views are yours. So are the integrations, drivers and
+   programs that you write with its public interfaces: you may keep them private, give
+   them away or sell them, and you owe us nothing for them. If you send us an idea or
+   tell us about a fault, we may use it without owing you anything.
+
+6. Your data
+   LiRAYS Scada sends us nothing about your plant, your users or how you use it.
+
+   Once a day, the server asks GitHub, where we publish the versions, whether there is a
+   newer one. GitHub receives the address of your connection. You can turn this off in
+   the settings. Any other connection to the outside, such as email, a login provider, a
+   certificate authority, a backup or a call to another service, happens only if you
+   configure it, and it is under the terms of whoever gives that service.
+
+7. Candidate versions
+   A version with "rc" in its number, such as 1.0.0-rc.2, is a candidate. It is
+   published so that people can try it, it is not finished, and it may have serious
+   faults. We advise you not to run a plant with it. If you do, you take that decision
+   and its risk.
+
+8. It is not a safety system
+   LiRAYS Scada shows and controls industrial equipment, but it does not protect people,
+   equipment or the environment. It may stop, be late, show a wrong value, miss an
+   alarm, or send a command that nobody wanted or not send one that somebody did.
+
+   a. Emergency stops, interlocks and every other safety function must be in the
+      equipment itself, and must work without LiRAYS Scada.
+   b. Do not use LiRAYS Scada, or its alarms, as the only means that prevents injury,
+      death, or serious damage to property or to the environment.
+   c. Do not use it in nuclear facilities, in weapons, to control aircraft, ships or
+      vehicles that carry people, or in equipment that keeps people alive.
+   d. Before you let it write to equipment, qualified people have to test each command,
+      its limits and what the equipment does when the connection is lost.
+   e. You decide who may enter and what each person may write. You also protect the
+      machine and its network, and keep backups.
+
+9. No warranty
+   LIRAYS SCADA IS FREE, AND IT IS GIVEN "AS IS" AND "AS AVAILABLE", WITH ALL ITS
+   FAULTS. AS FAR AS THE LAW ALLOWS, WE GIVE NO WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. THIS INCLUDES ANY IMPLIED WARRANTY OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. WE DO NOT PROMISE THAT IT HAS NO
+   FAULTS, THAT IT WORKS WITHOUT INTERRUPTION, THAT IT IS SECURE, OR THAT ITS VALUES AND
+   ALARMS ARE CORRECT OR ON TIME.
+
+   You decide whether it is right for your plant, and you test it before you depend on
+   it. The figures that we publish say what we measured and on which machine. They are
+   not a promise for yours.
+
+10. Limit of our liability
+   AS FAR AS THE LAW ALLOWS, WE ARE NOT LIABLE FOR LOST PRODUCTION, LOST PROFIT, LOST OR
+   WRONG DATA, STOPPED OR DAMAGED EQUIPMENT, THE COST OF A REPLACEMENT, OR ANY INDIRECT,
+   INCIDENTAL, SPECIAL, PUNITIVE OR CONSEQUENTIAL DAMAGE THAT COMES FROM LIRAYS SCADA,
+   FROM USING IT OR FROM NOT BEING ABLE TO USE IT.
+
+   AS FAR AS THE LAW ALLOWS, OUR WHOLE LIABILITY FOR EVERYTHING ELSE THAT HAS TO DO WITH
+   LIRAYS SCADA OR WITH THIS AGREEMENT IS NEVER MORE THAN 50 US DOLLARS IN TOTAL.
+
+   This applies to any kind of claim, such as one for breach of contract, negligence or
+   strict liability, and also when we were told that the damage could happen. It
+   protects LiRAYS LLC and also its owners, employees and contractors. You accept these
+   limits because we give you LiRAYS Scada at no cost.
+
+   Nothing in this agreement limits a liability that the law does not let us limit, such
+   as one for fraud or for damage caused on purpose.
+
+11. Claims of other people
+   This section applies if you use LiRAYS Scada for a business. If somebody else makes a
+   claim against us, our owners or our employees because you did not follow section 3,
+   section 8 or the law, you will defend us and pay what that claim costs, including
+   reasonable legal fees. This applies also if the claim says that we were negligent,
+   but not to the part of the damage that a court decides that we caused through our own
+   gross negligence or on purpose. We will tell you soon about the claim, and let you
+   direct the defense.
+
+12. Programs of others
+   LiRAYS Scada has parts made by others, each with its own license. Their notices come
+   with every package, and for those parts their licenses come before this agreement.
+   The LiRAYS Scada SDKs, the command line tool and the definitions of the protocol have
+   the MIT license, and not this one.
+
+13. Support and new versions
+   This agreement includes no support, and we do not promise new versions or
+   corrections. Support, and versions of LiRAYS Scada made for one customer, have a
+   contract of their own.
+
+   Each version comes with its own agreement, which you accept when you install or use
+   that version. A new agreement does not change what you may do with the versions that
+   you already have.
+
+14. The end of this agreement
+   If you break this agreement and do not correct that in 30 days after we tell you,
+   your right to use LiRAYS Scada ends, and you have to stop using it. If you break
+   points b to g of section 3, it ends at once. Breaking section 3 may cause us a damage
+   that money does not repair, so we may also ask a court to order that it stops. You
+   may end this agreement at any time by removing LiRAYS Scada. Your data remains yours,
+   and you may export it. Points d and e of section 3, and sections 5, 8 to 11 and 16,
+   continue after the end.
+
+15. Export
+   LiRAYS Scada uses encryption, and the laws of the United States on exports and
+   sanctions may apply to it. You may not use it, or give it to others, where or for
+   whom those laws forbid it. You declare that you are not in a country, or on a list of
+   persons, with which those laws forbid us to deal.
+
+16. Law and courts
+   This agreement follows the laws of the State of Florida, United States, without its
+   rules about conflicts of laws. The United Nations Convention on Contracts for the
+   International Sale of Goods does not apply. Any dispute goes only to the state or
+   federal courts in Duval County, Florida, and you and we accept those courts.
+
+   If you are a consumer, you keep the rights that the law of the place where you live
+   gives you and that a contract cannot take away.
+
+17. The rest
+   This is the whole agreement between you and us about LiRAYS Scada. If a part of it is
+   not valid, the rest still is, and that part applies as far as the law allows. If we
+   do not act when you break it, we do not lose the right to act later. You may pass
+   this agreement on only together with the installation that it covers. We may pass it
+   on to whoever continues our business.
+
+Questions: info@lirays.com
+
+LiRAYS LLC, Florida, United States

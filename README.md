@@ -3,6 +3,10 @@
 The installers of [LiRAYS Scada](https://liraysautomation.com), a SCADA platform for industrial
 plants. Its code is not here.
 
+**By downloading or using LiRAYS Scada you accept its [license agreement](LICENSE).** If you do not
+accept it, do not download it. It is free, also in production, but its code is not open: you may not
+decompile it, copy it into another product or offer it as a service that several customers share.
+
 **[Download the newest version](https://github.com/LiRAYS-Automation/lirays-downloads/releases/latest)**
 
 | For | File |
@@ -15,8 +19,8 @@ plants. Its code is not here.
 | Docker without internet | `lirays-image-amd64.tar.gz`, or `arm64` |
 | Plant gateways that their server updates without internet | `lirays-gateway-amd64.release`, or `arm64` |
 
-The guide to install, upgrade and maintain it is `lirays-guide.tar.gz`. Using LiRAYS Scada needs
-accepting its license agreement, `license.txt`.
+The guide to install, upgrade and maintain it is `lirays-guide.tar.gz`. Each version has its own
+license agreement, `license.txt`.
 
 ## Install it
 
